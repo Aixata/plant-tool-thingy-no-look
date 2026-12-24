@@ -1,0 +1,13 @@
+AndroidManifest.xml
+  package: com.Avenza -> gibpls.Avenza
+  permission: gibpls.Avenza.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+  authorities: gibpls.Avenza.{reactnativefirebasecrashlyticsinitprovider,reactnativefirebaseappinitprovider,firebaseinitprovider,androidx-startup}
+  RedirectUriReceiverActivity: keep com.Avenza scheme, add gibpls.Avenza scheme
+resources/package_1/package.json: package_name
+resources/package_1/res/values/public.xml: resources package attr
+resources/package_1/res/values/strings.xml: avenza_content_provider = gibpls.Avenza.provider
+assets/fonts.conf: cachedir /data/data/gibpls.Avenza/cache/.fontconfig
+FilePickerFragment.smali: /Android/data/gibpls.Avenza/files
+AppKeyProvider.smali: gibpls.Avenza
+BuildConfig.smali: APPLICATION_ID = gibpls.Avenza
+DatabaseHelper.smali: //data//gibpls.Avenza//databases//
